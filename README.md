@@ -74,11 +74,10 @@ Whether it's crafting immersive levels in Unreal Engine, designing intelligent A
 
 **Technologies:**  
 🎮 Unreal Engine / Unity  
-🌐 JavaScript / HTML / CSS / PHP / SQL  
+🌐 JavaScript / 🌐 HTML / 🎨 CSS / 🐘 PHP / 🗄️ SQL / 🐍 Python / 🔷 TypeScript / ⚛️ React / 🟢 Node.js / 🐳 Docker / 🍃 MongoDB
 
 **Currently learning:**  
-☕ Java / 🐍 Python / C / C++ / C# / Unreal Blueprints / Ruby
-
+☕ Java / 💻 C / ⚡ C++ / 🎯 C# / 🎮 Unreal Blueprints / 💎 Ruby
 **Other Skills:**  
 
 🛠️ System Administration (Windows & Linux)<br>
