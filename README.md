@@ -18,6 +18,7 @@
 
 <p align="center">
 
+
 <div align="center">
 
 # Daniel Trzeciński | DanielTRZ
@@ -34,9 +35,9 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=DanielTRZ&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=DanielTRZ&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielTRZ&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielTRZ&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 
 </div>
 
@@ -46,7 +47,7 @@
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=DanielTRZ&theme=tokyo-night&hide_border=true" />
+<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DanielTRZ&theme=tokyo-night&hide_border=true" />
 
 </div>
 
@@ -57,16 +58,6 @@
 <div align="center">
 
 [![Poland Ranking](https://user-badge.committers.top/Poland/DanielTRZ.svg)](https://committers.top/Poland)
-
-</div>
-
----
-
-## GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=DanielTRZ&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" />
 
 </div>
 
