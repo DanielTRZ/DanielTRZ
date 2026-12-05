@@ -19,28 +19,6 @@
 <p align="center">
 
 
-<div align="center">
-
-# Daniel Trzeciński | DanielTRZ
-
-### Full-Stack Developer • IT Specialist • Game Developer
-
-[![GitHub](https://img.shields.io/badge/GitHub-DanielTRZ-181717?style=for-the-badge&logo=github)](https://github.com/DanielTRZ)
-
-</div>
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=DanielTRZ&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielTRZ&layout=compact&theme=tokyonight&hide_border=true" height="180" />
-
-</div>
-
 ---
 
 ## Contribution Activity
@@ -51,23 +29,6 @@
 
 </div>
 
----
-
-## Committers Ranking
-
-<div align="center">
-
-[![Poland Ranking](https://user-badge.committers.top/Poland/DanielTRZ.svg)](https://committers.top/Poland)
-
-</div>
-
----
-
-<div align="center">
-
-**Building, learning and creating every day.**
-
-</div>
 
 
 </p>
