@@ -3,7 +3,6 @@
 -->
 
 
-
 <!-- Odznaka aktywności w Polsce -->
 <p align="center">
   <strong>🏆 Top Committers in Poland</strong><br><br>
