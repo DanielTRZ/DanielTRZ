@@ -16,22 +16,6 @@
 
 
 
-<p align="center">
-
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DanielTRZ&theme=tokyo-night&hide_border=true" />
-
-</div>
-
-
-
-</p>
 ---
 
 <!-- 🔠 Typing animation -->
@@ -361,8 +345,24 @@ Explore our GitHub org:<br/>
 </div>
 
 
+——-
+
+<p align="center">
 
 
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DanielTRZ&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+
+
+</p>
 ---
 
 ## 🌍 Links & Portfolio
