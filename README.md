@@ -21,6 +21,15 @@
   </picture>
  </a>
 </p>
+<p align="center">
+ <a href="https://www.star-history.com/danieltrz">
+  <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?user=DanielTRZ&year=2025&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/badge?user=DanielTRZ&year=2025" />
+   <img alt="Top Committer" src="https://api.star-history.com/badge?user=DanielTRZ&year=2025" />
+  </picture>
+ </a>
+</p>
 ---
 
 <!-- 🔠 Typing animation -->
