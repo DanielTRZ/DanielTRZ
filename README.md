@@ -12,10 +12,10 @@
   </a>
 </p>
 
+<p align="center">
+[![Top Committer](https://api.star-history.com/badge?user=DanielTRZ&year=2026)](https://www.star-history.com/danieltrz)
 
-
-
-
+</p>
 ---
 
 <!-- 🔠 Typing animation -->
