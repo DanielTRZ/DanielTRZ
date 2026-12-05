@@ -12,11 +12,11 @@
   </a>
 </p>
 
-
+<p align="center">
 
 [![Worldwide GitHub Ranking](https://user-badge.committers.top/Worldwide/DanielTRZ.svg)](https://user-badge.committers.top/Worldwide/DanielTRZ)
 
-
+</p>
 ---
 
 <!-- 🔠 Typing animation -->
