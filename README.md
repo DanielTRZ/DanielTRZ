@@ -12,6 +12,8 @@
   </a>
 </p>
 
+
+[![committers.top badge](https://user-badge.committers.top/poland_public/DanielTRZ.svg)](https://user-badge.committers.top/poland_public/DanielTRZ)
 ---
 
 <!-- 🔠 Typing animation -->
