@@ -12,9 +12,72 @@
   </a>
 </p>
 
+
+
+
+
 <p align="center">
 
-[![Worldwide GitHub Ranking](https://user-badge.committers.top/Worldwide/DanielTRZ.svg)](https://user-badge.committers.top/Worldwide/DanielTRZ)
+<div align="center">
+
+# Daniel Trzeciński | DanielTRZ
+
+### Full-Stack Developer • IT Specialist • Game Developer
+
+[![GitHub](https://img.shields.io/badge/GitHub-DanielTRZ-181717?style=for-the-badge&logo=github)](https://github.com/DanielTRZ)
+
+</div>
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=DanielTRZ&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielTRZ&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=DanielTRZ&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+---
+
+## Committers Ranking
+
+<div align="center">
+
+[![Poland Ranking](https://user-badge.committers.top/Poland/DanielTRZ.svg)](https://committers.top/Poland)
+
+</div>
+
+---
+
+## GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=DanielTRZ&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Building, learning and creating every day.**
+
+</div>
+
 
 </p>
 ---
